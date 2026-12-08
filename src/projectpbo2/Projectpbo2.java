@@ -1,22 +1,24 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
 package projectpbo2;
-    import CRUD.configdb;
 
-/**
- *
- * @author ACER
- */
+// Meng-import class configdb dari package CRUD
+//import CRUD.configdb;
+//import java.sql.Connection;
+import frame.frameUtama;
+
 public class Projectpbo2 {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
-        new configdb();
+        //new configdb().simpandvd("d001", "Kisah Warganet", "Drama", "70", "2026");
+        //System.out.println("Menjalankan program utama...");
+
+        //Memanggil method getKoneksi() dari class configdb
+        //Connection conn = configdb.getKoneksi();
+
+        //if (conn != null) {
+          //  System.out.println("Status: Siap melakukan operasi database.");
+        //} else {
+      //      System.out.println("Status: Gagal terhubung ke database. Periksa MySQL/Laragon.");
+        //}
+         new frameUtama().setVisible(true);
     }
-    
 }
